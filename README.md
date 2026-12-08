@@ -1,13 +1,18 @@
-# Web games
+# Browser Games
 
-Browser games designed and built with AI tools (Claude Code, generated art and sound), made for Yandex Games and CrazyGames.
+Playable 2D and 3D browser games built with Three.js, Phaser 3, Web Audio API and AI workflows.
 
-Play: https://brigadirfound.github.io/games/
+**Play all games:** https://brigadirfound.github.io/games/  
+**Portfolio:** https://brigadirfound.ru
 
-- `not-a-sound/`: first-person horror, the stalker hunts by sound
-- `ghostfire/`: voxel FPS, 1v1 against a recorded ghost player
-- `gaff-ice-duel/`: 1v1 arcade duel on ice
-- `autopark/`: merge idle with cars (Phaser 3)
-- `sta/`: 3D open-world prototype (Three.js), UI in Russian
+| Game | Genre & Tech | Live Build |
+| --- | --- | --- |
+| **Not a Sound** | First-person stealth horror where the stalker hunts by sound (`not-a-sound/`) | [Play](https://brigadirfound.github.io/games/not-a-sound/) · [One-pager](https://brigadirfound.github.io/games/not-a-sound-onepager/) |
+| **Ghostfire** | Voxel FPS 1v1 against a recorded ghost player + map/skin editor (Three.js, Web Audio) | [Play](https://brigadirfound.github.io/games/ghostfire/) · [Source](https://github.com/brigadirfound/ghostfire) |
+| **Gaff Ice Duel** | Fast 1v1 arcade duel on ice (`gaff-ice-duel/`) | [Play](https://brigadirfound.github.io/games/gaff-ice-duel/) |
+| **Autopark** | Car merge idle game (Phaser 3) | [Play](https://brigadirfound.github.io/games/autopark/) |
+| **S.T.A.** | 3D open-world driving prototype (Three.js, UI in Russian) | [Play](https://brigadirfound.github.io/games/sta/) |
 
-Third-party libraries keep their own licenses (three.js and Phaser: MIT). Vehicle models in `sta/` are CC BY 4.0, credits in `sta/transport-credits.html`. Game code and original assets: all rights reserved.
+## Credits & Licenses
+
+Third-party libraries keep their own licenses (`three.js` and `Phaser`: MIT). Vehicle models in `sta/` are licensed under CC BY 4.0 (credits in `sta/transport-credits.html`). Game code and original assets: all rights reserved.
